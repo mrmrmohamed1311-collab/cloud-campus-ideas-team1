@@ -7,7 +7,12 @@ lost, versions get mixed up, and students who miss a message may never
 see an important document.
 
 Proposed Idea
-To be added in Issue #1.
+
+-Create one shared cloud space where each course has its own folder.
+-Instructors upload lectures, assignments and reading materials in one place.
+-Students open and download files from any device with their university account.
+-Files are organised by course and week, with clear names (for example: AIS/Week-03/Lecture-Slides.pdf).
+-Updated files replace old ones, so everyone sees the latest version.
 
 Target Users
 

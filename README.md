@@ -22,4 +22,6 @@ Target Users
 
 
 Benefits
-To be added in Issue #2.
+1. Everything for a course is in one easy-to-find place.
+2. Students always have the latest version of each file.
+3. Less time wasted searching through emails and chats.
